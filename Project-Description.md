@@ -8,7 +8,7 @@ There are many websites that offer such functionality:
 We would like to introduce a new portal for selling and buying goods, similar to the aforementioned ones. This new portal allows users to advertise, sell (directly or through an auction), and buy goods.
 
 ### User stories
-* As a user I want to place an ad for advertising products (used and new).
+* As a user I want to place ads for advertising products (used and new).
 * As a user I want to search for relevant ads in a specific category.
 * As a user I want to get exhaustive information about a product (e.g. pictures, specifications, status, etc.)
 * As a user I want to quickly send an enquiry to the ad placer .
