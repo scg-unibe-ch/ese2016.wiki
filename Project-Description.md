@@ -5,15 +5,15 @@ There are many websites that offer such functionality:
 * www.ebay.com
 * www.amazon.com
 
-We would like to introduce a new portal for selling and buying goods. This new portal allows users to advertise, sell (directly or through an auction), and buy goods.
+We would like to introduce a new portal for selling and buying goods, similar to the aforementioned ones. This new portal allows users to advertise, sell (directly or through an auction), and buy goods.
 
 ### User stories
-* As a user I want to place an ad for advertising a room in a shared apartment 
-* As a user I want to search for relevant ads in a specific area
-* As a user I want to get exhaustive information about a room (e.g. pictures, location, roommate profiles, ..)
-* As a user I want to quickly send an enquiry to the ad placer 
-* As an ad placer I want to conveniently manage enquiries and organize on-site visits 
-* As a user I want to manage scheduled visits 
-* As an ad placer I want to compile a list of the most promising candidates 
-* As a user I want to bookmark interesting ads
-* As a user I want to subscribe to alerts to be informed about relevant ads
+* As a user I want to place an ad for advertising products (used and new).
+* As a user I want to search for relevant ads in a specific category.
+* As a user I want to get exhaustive information about a product (e.g. pictures, specifications, status, etc.)
+* As a user I want to quickly send an enquiry to the ad placer .
+* As a seller I want to conveniently manage my ads.
+* As a seller I want to decide on the payment methods.
+* As a seller I want to manage my auctions (start price, deadline, increments, etc.)
+* As a buyer I want to get notifications about the auctions I am participating in.
+* As a user I want to have a "wish list" of items.
