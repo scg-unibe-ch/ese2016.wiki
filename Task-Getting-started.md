@@ -17,7 +17,6 @@ The groups will be communicated the following Tuesday.
 * install <a href="https://www.eclipse.org/downloads/">eclipse</a>
 * import existing maven project to eclipse
 * build the application using the **maven plugin**
-* save the project on github in a repo named `ese2014_warmup`. Use the same account that you mentioned when filling out the registration web form. 	
 
 Recommended readings for maven: 
 * <a href="http://maven.apache.org/archetype/maven-archetype-plugin/usage.html">How to install an archetype</a>
