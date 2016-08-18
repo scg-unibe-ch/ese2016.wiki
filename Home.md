@@ -5,7 +5,7 @@
 * Use <a href="https://piazza.com/unibe.ch/fall2016/ese2016/home">Piazza</a> to ask questions and get answers.
 
 ## Exercises
-\* Assignment deadline is always on the day before the subsequent exercise hour.
+\* Assignment deadline is always on following Tuesday @23:55.
 
 <table>
   <tr>
