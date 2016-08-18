@@ -3,10 +3,10 @@
 To register for the project, you must
 
 * have an account on **github.com**
-* Fill out the [ESE registration form](https://docs.google.com/forms/d/1bDCa9FH0USYnAshc2trGnSM-PtYU0bl5GfNyHgC66WM/viewform) 
+* Fill out the [ESE registration form](https://goo.gl/forms/rsUbEscA3dZgx2lP2) 
 
 The registration will close on **Monday September 28 @ 23.59**. <br>
-The groups will be communicated the following day (Tuesday).
+The groups will be communicated the following Tuesday.
 
 ## 2. Code: Environment setup
 
