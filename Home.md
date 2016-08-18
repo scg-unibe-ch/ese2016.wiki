@@ -2,7 +2,7 @@
 
 * [What is ESE about?](https://github.com/scg-unibe-ch/ese2016/wiki/About-ESE)
 * [ESE course page](http://scg.unibe.ch/teaching/ese)
-* Contact information: ese-staff@lists.inf.unibe.ch (use @students.unibe.ch account !)
+* Use Piazza to ask questions and get answers <a href="piazza.com/unibe.ch/fall2016/ese2016/home">Piazza</a>.
 
 ## Exercises
 \* Assignment deadline is always on the day before the subsequent exercise hour.
