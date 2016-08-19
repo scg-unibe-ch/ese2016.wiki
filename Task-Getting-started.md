@@ -1,4 +1,4 @@
-## 1. Registration
+## 1. Registration (_Mandatory_)
 
 To register for the project, you must
 
@@ -8,7 +8,7 @@ To register for the project, you must
 The registration will close on **Monday September 28 @ 23:59**. <br>
 The groups will be communicated the following Tuesday.
 
-## 2. Code: Environment setup
+## 2. Code: Environment setup (_Recommended_)
 
 * install <a href="http://maven.apache.org/download.cgi">maven</a>
 * create a project from the archetype 'co.ntier:spring-mvc-archetype' (from command line)
@@ -17,12 +17,3 @@ The groups will be communicated the following Tuesday.
 * install <a href="https://www.eclipse.org/downloads/">eclipse</a>
 * import existing maven project to eclipse
 * build the application using the **maven plugin**
-
-Recommended readings for maven: 
-* <a href="http://maven.apache.org/archetype/maven-archetype-plugin/usage.html">How to install an archetype</a>
-* <a href="http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html">Maven in 5 min</a>
-
-Recommended readings for github: 
-* [Troubleshooting SSH issues](http://help.github.com/troubleshooting-ssh/)
-* [Working with remotes](http://help.github.com/remotes/)
-* [Forking a project](http://help.github.com/forking/)
