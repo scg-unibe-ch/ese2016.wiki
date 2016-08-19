@@ -5,5 +5,6 @@
 * Follow the instructions to be able to build it.
 * Run the app and play around with it.
 
-**Then, **
+**Then,**
+
 describe the system in terms of use case diagrams and scenarios.
