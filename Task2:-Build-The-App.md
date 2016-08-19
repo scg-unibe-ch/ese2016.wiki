@@ -1,4 +1,4 @@
-**First ...**
+**First,**
 
 * Download the baseProject.
 * Put the app in your team repository and push.
