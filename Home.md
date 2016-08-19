@@ -79,16 +79,16 @@
 	<tr>
 		<td>Dec 14</td>
 		<td>Project showcase</td>
-		<td>TBD</td>
+		<td>---</td>
 	</tr>
 	<tr>
 		<td>Dec 21</td>
 		<td>Exam preparation</td>
-		<td>TBD</td>
+		<td>---</td>
 	</tr>
 	<tr>
 		<td>Jan 12</td>
 		<td><a href="wiki/Exam">Final Exam</a></td>
-		<td>TBD</td>
+		<td>---</td>
 	</tr>
 </table>
