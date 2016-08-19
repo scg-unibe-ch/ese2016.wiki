@@ -28,67 +28,67 @@
 	<tr>
 		<td>Oct 5</td>
 		<td>Requirements Elicitation</td>
-		<td><a href="wiki/Task-Requirements">Requirements Specification</a></td>
+		<td>TBD</td>
   </tr>
   <tr>
 		<td>Oct 12</td>
 		<td>Requirements review</td>
-		<td><a href="wiki/Task-UIPrototype">UI prototype</a></td>
+		<td>TBD</td>
 	</tr>
 	<tr>
 		<td>Oct 19</td>
 		<td>Prototype review & Planning</td>
-		<td><i>development</i></td>
+		<td>TBD</td>
 	</tr>
 	<tr>
 		<td>Oct 26</td>
 		<td>Meeting</td>
-		<td><i>development</i></td>
+		<td>TBD</td>
 	</tr>
 	<tr>
 		<td>Nov 2</td>
 		<td>Meeting</td>
-		<td><i>development</i></td>
+		<td>TBD</td>
 	
 	</tr>
 	<tr>
 		<td>Nov 9</td>
 		<td>Meeting / Testing tutorial</td>
-		<td><a href="wiki/Task-Release1">v1 Release</a></td>
+		<td>TBD</td>
 	</tr>
 	<tr>
 		<td>Nov 16</td>
 		<td>Meeting / Experiment</td>
-		<td><a href="wiki/Task-Cross-Reviewing">cross-reviewing</a></td>
+		<td>TBD</td>
 	</tr>
 	<tr>
 		<td>Nov 23</td>
 		<td>Meeting</td>
-		<td><i>development</i></td>
+		<td>TBD</td>
 	</tr>
 	<tr>
 		<td>Nov 30</td>
 		<td>Meeting</td>
-		<td><i>development</i></td>
+		<td>TBD</td>
 	</tr>
 	<tr>
 		<td>Dec 7</td>
 		<td>Usability testing</td>
-		<td><a href="wiki/Task-Showcase">Showcase presentation + v2 Release</a></td>
+		<td>TBD</td>
 	</tr>
 	<tr>
 		<td>Dec 14</td>
 		<td>Project showcase</td>
-		<td>-</td>
+		<td>TBD</td>
 	</tr>
 	<tr>
 		<td>Dec 21</td>
 		<td>Exam preparation</td>
-		<td>-</td>
+		<td>TBD</td>
 	</tr>
 	<tr>
 		<td>Jan 12</td>
 		<td><a href="wiki/Exam">Final Exam</a></td>
-		<td>-</td>
+		<td>TBD</td>
 	</tr>
 </table>
