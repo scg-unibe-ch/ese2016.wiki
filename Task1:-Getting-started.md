@@ -16,4 +16,4 @@ The groups will be communicated the following Tuesday.
 * test the deployed application in your browser (http://localhost:8080)
 * install <a href="https://www.eclipse.org/downloads/">eclipse</a>
 * import existing maven project to eclipse
-* build the application using the **eclipse maven plugin**
+* build the application using the <a href="https://marketplace.eclipse.org/content/maven-integration-eclipse-luna-and-newer">Maven Eclipse plugin</a>
