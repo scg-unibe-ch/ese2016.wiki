@@ -22,7 +22,7 @@
 	<tr>
 		<td>Sep 28</td>
 		<td>MVC, ORM Tutorials</td>
-		<td><a href="wiki/Task2:-Build-The-App">First application</a></td>
+		<td><a href="wiki/Task2:-Build-The-App">Build the App</a></td>
 	</tr>
 
 	<tr>
