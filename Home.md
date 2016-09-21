@@ -15,13 +15,13 @@
   </tr>
   <tr>
         <td>Sep 21</td>
-		<td>Introduction + Maven Tutorial</td> 
+		<td>Introduction + Maven</td> 
         <td><a href="wiki/Task1:-Getting-started">Getting started</a></td>
 		
 	</tr>
 	<tr>
 		<td>Sep 28</td>
-		<td>MVC, ORM Tutorials</td>
+		<td>MVC and ORM</td>
 		<td><a href="wiki/Task2:-Build-The-App">Build the App</a></td>
 	</tr>
 
