@@ -7,4 +7,4 @@
 
 **Then,**
 
-describe the system in terms of use case diagrams and scenarios.
+describe the system in terms of use case diagrams. Put your diagrams in a document and push it to the repository. Name your document "System_as_is" and put in a directory called "documentation".
