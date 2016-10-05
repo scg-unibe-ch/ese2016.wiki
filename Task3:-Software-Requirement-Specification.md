@@ -42,7 +42,7 @@ Try to characterize your user, understand his needs and specify his interactions
 In section 3 you define all the [functionalities](http://en.wikipedia.org/wiki/Functional_requirement) that your application needs in order to fulfill the scenarios described in section 2. These are the features that your application must be able to provide in order to fulfill the expectations of your customer. In this section you also specify additional requirements (related to performance, interactions with other systems, etc..). 
 
 
-## Appendix A: References
+## References
 
 ### Use Case Scenarios
 - http://www.gatherspace.com/static/use_case_example.html
