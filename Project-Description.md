@@ -12,4 +12,14 @@ Our company has a website for the real estate market. This website has the follo
 
 Following the success of our company, we need to expand our market to buying, selling, and renting properties of all types, not only apartments or rooms. Also the UI of the website looks and feels old style and needs to be refurbished into a more elegant and modern shape.
 
-Throughout the coming weeks, you will be asked to add features, remove features, fix bugs, and upgrade the project into a better product.
+To be more specific, the new requirements include:
+- A user can put an ad to sell properties directly or through an auction.
+- A user can search for properties for sale similarly to the search form for properties for rent
+- A user can create search alerts which notify him about new ads corresponding the search criteria.
+- Extend the search capabilities to cover more filter criteria
+- Different user roles: Premium and Norman
+   - Premium users: get alerts and results early 
+   - Normal users get the results a bit late
+   - The adds of premium user are a bit higher in the result list
+
+	
