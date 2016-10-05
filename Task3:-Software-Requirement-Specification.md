@@ -1,5 +1,5 @@
 ## Assignment
-For this assignment we ask you to write a [Software requirements specification](http://en.wikipedia.org/wiki/Software_requirements_specification) (SRS) document. Name your document "SRS" and put inside the "documentation" directory in your repo.
+For this assignment we ask you to write a [Software requirements specification](http://en.wikipedia.org/wiki/Software_requirements_specification) (SRS) document. Name your document "SRS" and put it inside the "documentation" directory in your repo.
 
 ## What is the SRS document?
 This document contains an exhaustive description of the system that you will maintain. 
