@@ -43,11 +43,13 @@ In section 3 you define all the [functionalities](http://en.wikipedia.org/wiki/F
 
 
 ## Appendix A: References
+
 ### Use Case Scenarios
 - http://www.gatherspace.com/static/use_case_example.html
 - http://www.readysetpro.com/whitepapers/usecasetut.html
 - http://www.bredemeyer.com/pdf_files/functreq.pdf
 - [J. Spolsky, Functional Specifications](http://www.joelonsoftware.com/articles/fog0000000036.html)
+
 ### SRS Templates
 - www.csse.monash.edu.au/~sitar/CSE4002/Lectures/srs_template-1.doc
 - www.computing.dcu.ie/~renaat/CA326/srs_template2.doc
