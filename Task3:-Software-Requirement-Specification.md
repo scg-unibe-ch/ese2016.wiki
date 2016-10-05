@@ -7,7 +7,7 @@ In this phase you need to focus on the needs expressed by your customer, ignorin
 First, write the SRS for the system-as-is. Then read the [requirement document](/scg-unibe-ch/ese2016/wiki/Project-Description) provided by the customer and incorporate the new requirements in the SRS. Note that the requirements are high level and vague. You need to talk to your customer and clarify things out. Get as much details as possible to remove any 
 
 There are many templates that you can use. 
-You are free to choose your favorite one or to define your own. 
+You are free to choose your favorite one or to define your own. You are also free to choose any format (Word, LaTeX, ...) for your SRS document.
 
 The document that you will write is meant to work as a contract between you and your customer. 
 The customer must be able to read it and understand if your vision of the project is aligned with his. 
@@ -40,7 +40,6 @@ This is typically done by writing use cases and describing typical user scenario
 Try to characterize your user, understand his needs and specify his interactions with the application. 
 
 In section 3 you define all the [functionalities](http://en.wikipedia.org/wiki/Functional_requirement) that your application needs in order to fulfill the scenarios described in section 2. These are the features that your application must be able to provide in order to fulfill the expectations of your customer. In this section you also specify additional requirements (related to performance, interactions with other systems, etc..). 
-
 
 ## References
 
