@@ -37,7 +37,7 @@
 	</tr>
 	<tr>
 		<td>Oct 19</td>
-		<td>Prototype review & Planning</td>
+		<td>Meeting</td>
 		<td>TBD</td>
 	</tr>
 	<tr>
@@ -53,12 +53,12 @@
 	</tr>
 	<tr>
 		<td>Nov 9</td>
-		<td>Meeting / Testing tutorial</td>
+		<td>Meeting</td>
 		<td>TBD</td>
 	</tr>
 	<tr>
 		<td>Nov 16</td>
-		<td>Meeting / Experiment</td>
+		<td>Meeting</td>
 		<td>TBD</td>
 	</tr>
 	<tr>
