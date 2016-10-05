@@ -17,7 +17,7 @@ To be more specific, the new requirements include:
 - A user can search for properties for sale similarly to the search form for properties for rent
 - A user can create search alerts which notify him about new ads corresponding the search criteria.
 - Extend the search capabilities to cover more filter criteria
-- Different user roles: Premium and Norman
+- Different user roles: Premium and Normal
    - Premium users: get alerts and results early 
    - Normal users get the results a bit late
    - The adds of premium user are a bit higher in the result list
