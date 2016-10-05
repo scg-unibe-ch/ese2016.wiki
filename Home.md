@@ -27,8 +27,8 @@
 
 	<tr>
 		<td>Oct 5</td>
-		<td>Requirements Elicitation</td>
-		<td>TBD</td>
+		<td>Requirement Collection</td>
+		<td><a href="wiki/Task3:-Software-Requirement-Specification</a></td>
   </tr>
   <tr>
 		<td>Oct 12</td>
