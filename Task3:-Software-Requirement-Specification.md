@@ -1,6 +1,7 @@
 ## Assignment
-For this assignment you are asked to write a [Software requirements specification](http://en.wikipedia.org/wiki/Software_requirements_specification) (SRS) document. 
+For this assignment you are asked to write a [Software requirements specification](http://en.wikipedia.org/wiki/Software_requirements_specification) (SRS) document. Name your document "SRS" and put inside the "documentation" directory in your repo.
 
+## What is the SRS document?
 This document contains an exhaustive description of the system that you will maintain. 
 In this phase you need to focus on the needs expressed by your customer, ignoring any detail regarding how you will implement them.
 First, write the SRS for the system-as-is. Then read the [requirement document](/scg-unibe-ch/ese2016/wiki/Project-Description) provided by the customer and incorporate the new requirements in the SRS. Note that the requirements are high level and vague. You need to talk to your customer and clarify things out. Get as much details as possible to remove any 
