@@ -32,7 +32,7 @@
   </tr>
   <tr>
 		<td>Oct 12</td>
-		<td>Requirements review</td>
+		<td>Meeting</td>
 		<td>TBD</td>
 	</tr>
 	<tr>
