@@ -54,7 +54,7 @@
 	<tr>
 		<td>Nov 9</td>
 		<td>Release 2.0</td>
-		<td>development</td>
+		<td>Code Cross Review</td>
 	</tr>
 	<tr>
 		<td>Nov 16</td>
