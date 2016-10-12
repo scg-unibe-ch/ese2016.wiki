@@ -53,7 +53,7 @@
 	</tr>
 	<tr>
 		<td>Nov 9</td>
-		<td>Meeting</td>
+		<td>Release 2.0</td>
 		<td>TBD</td>
 	</tr>
 	<tr>
