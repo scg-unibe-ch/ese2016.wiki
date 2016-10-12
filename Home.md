@@ -33,48 +33,48 @@
   <tr>
 		<td>Oct 12</td>
 		<td>Meeting</td>
-		<td>TBD</td>
+		<td>development</td>
 	</tr>
 	<tr>
 		<td>Oct 19</td>
 		<td>Meeting</td>
-		<td>TBD</td>
+		<td>development</td>
 	</tr>
 	<tr>
 		<td>Oct 26</td>
 		<td>Meeting</td>
-		<td>TBD</td>
+		<td>development</td>
 	</tr>
 	<tr>
 		<td>Nov 2</td>
 		<td>Meeting</td>
-		<td>TBD</td>
+		<td>development</td>
 	
 	</tr>
 	<tr>
 		<td>Nov 9</td>
 		<td>Release 2.0</td>
-		<td>TBD</td>
+		<td>development</td>
 	</tr>
 	<tr>
 		<td>Nov 16</td>
 		<td>Meeting</td>
-		<td>TBD</td>
+		<td>development</td>
 	</tr>
 	<tr>
 		<td>Nov 23</td>
 		<td>Meeting</td>
-		<td>TBD</td>
+		<td>development</td>
 	</tr>
 	<tr>
 		<td>Nov 30</td>
 		<td>Meeting</td>
-		<td>TBD</td>
+		<td>development</td>
 	</tr>
 	<tr>
 		<td>Dec 7</td>
 		<td>Usability testing</td>
-		<td>TBD</td>
+		<td>development</td>
 	</tr>
 	<tr>
 		<td>Dec 14</td>
