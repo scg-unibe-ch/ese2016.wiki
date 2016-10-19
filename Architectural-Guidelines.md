@@ -19,6 +19,7 @@
 - Forms should only be accessed by controller classes.
 - DAO objects should only be accessed from service classes.
 - Model classes should only reference classes from the package  `<your_package_prefix>.model` or any of its sub-packages.
+- All dependencies to external jars or libraries should be specified through maven. The maven command ‘mvn validate’ should not fail.
 
 ### 4. Design
 
