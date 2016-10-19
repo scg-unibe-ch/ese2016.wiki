@@ -30,3 +30,10 @@
 - All access to the database should be done through DAO objects. You should not use SQL queries to extract data from the database. Currently the service GeoDataService breaks this rules. You do not have to fix this service, however, you should not use SQL queries in any other services.
 - Form classes should only contain accessors and attributes.
 - All requests to a controller objects should have logging support. A log entry should be added when a controller receives a request and when the controller returns a value to the caller. Long entries should be placed in the file `controller.log`. Log entries should contain relevant information related to the request. Log entries should follow a common structure.
+
+### 5. Testing
+
+- All the paths exposed by a controller should have a test.
+- Data should be added into the database using dedicated service classes
+- Tests for services, controllers and DAO objects should be in test classes annotated with @WebAppConfiguration
+- All services containing test data should be placed in the package `<your_package_prefix>.test.testData`
