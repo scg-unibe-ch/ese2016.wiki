@@ -33,7 +33,7 @@
 
 ### 5. Testing
 
-- All the paths exposed by a controller should have a test.
+- Any path exposed by a controller should have a test.
 - Data should be added into the database using dedicated service classes
-- Tests for services, controllers and DAO objects should be in test classes annotated with @WebAppConfiguration
-- All services containing test data should be placed in the package `<your_package_prefix>.test.testData`
+- Tests for services, controllers and DAO objects should be in test classes should be run using the SpringJUnit4ClassRunner.
+- All services populating the database with test data, should be placed in the package `<your_package_prefix>.test.testData`
