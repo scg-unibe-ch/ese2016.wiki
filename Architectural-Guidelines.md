@@ -10,14 +10,15 @@
 - All controller objects should be placed in a single package named `<your_package_prefix>.controller`. You can choose the name for `<your_package_prefix>`. The package  `<your_package_prefix>.controller` should only contain controller classes. Utility classes needed by controllers should be placed in a package named  `<your_package_prefix>.controller.utils`. 
 - All service objects should be placed in a single package named `<your_package_prefix>.controller.service`. The package `<your_package_prefix>.controller.service` should only contain service classes. Utility classes needed by services should be placed in a package named  `<your_package_prefix>.controller.service.utils`
 - All classes modeling forms should be placed in a single package named  `<your_package_prefix>.controller.pojos.forms`. The package `<your_package_prefix>.controller.pojos.forms` should only contain forms.
-- All model entities should be placed in a package named  `<your_package_prefix>.model`. The package `<your_package_prefix>.model` should only contain model entities. Utility  classes needed by model entities should be placed in a package named  `<your_package_prefix>.model.utils`.
+- All model entities should be placed in a package named  `<your_package_prefix>.model`. The package `<your_package_prefix>.model` should only contain model entities or enumerations needed by model entities. Other utility  classes needed by model entities should be placed in a package named  `<your_package_prefix>.model.utils`.
 - All classes modeling DAO  objects should be placed in a package named `<your_package_prefix>.model.dao`. The package  `<your_package_prefix>.model.dao` should only contain DAO classes.
 
 ### 3. Dependencies
 
 - Controller objects should not be referenced or called directly from any part of the system. This includes also jsp files. Currently the file getsipcodes.jsp is an exception to this rule. You do not have to fix this, however, you should not access services this way.
-- Forms should only be accessed by controller classes.
-- DAO objects should only be accessed from service classes.
+- Forms should only be accessed by controller and service classes.
+- Service classes accessed by controller classes.
+- DAO classes should only be accessed from service classes.
 - Model classes should only reference classes from the package  `<your_package_prefix>.model` or any of its sub-packages.
 - All dependencies to external jars or libraries should be specified through maven. The maven command ‘mvn validate’ should not fail.
 
@@ -36,4 +37,5 @@
 - Any path exposed by a controller should have a test.
 - Data should be added into the database using dedicated service classes
 - Tests for services, controllers and DAO objects should be in test classes should be run using the SpringJUnit4ClassRunner.
-- All services populating the database with test data, should be placed in the package `<your_package_prefix>.test.testData`
+- All services populating the database with test data, should be placed in the package `<your_package_prefix>.test.testData`. This package should only contain services providing test data.
+- The name of service classes placed in the package `<your_package_prefix>.test.testData` should end with the suffix `Saver`
