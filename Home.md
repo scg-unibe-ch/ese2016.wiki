@@ -54,7 +54,7 @@
 	<tr>
 		<td>Nov 9</td>
 		<td>Release 2.0</td>
-		<td>Code Review</td>
+		<td><a href="wiki/Task4:-Crash-your-opponents">Crash your opponent</a></td>
 	</tr>
 	<tr>
 		<td>Nov 16</td>
