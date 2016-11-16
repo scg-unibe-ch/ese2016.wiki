@@ -74,7 +74,7 @@
 	<tr>
 		<td>Dec 7</td>
 		<td>Final Meeting</td>
-		<td>development</td>
+		<td>Prepare your showcase</td>
 	</tr>
 	<tr>
 		<td>Dec 14</td>
