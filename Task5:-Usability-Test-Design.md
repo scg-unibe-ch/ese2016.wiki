@@ -4,7 +4,9 @@ For next week, you are going to design usability tests and run them by your cust
 Make sure to design your tasks to take no more than 30 minutes.
 
 ##Assignment:
-Create a directory in your project directory called "usability". Write down your usability tasks in a document called "scenarios" under the "usability" directory.
+- Fix the bugs reported by your reviewers.
+- Make sure your application is clean from any major bugs. Nothing is worse for usability than crashing application :)
+- Create a directory in your project directory called "usability". Write down your usability tasks in a document called "scenarios" under the "usability" directory.
 
 ##References:
 Here is a cool and quick tutorial on how to do it, but feel free to look around:
