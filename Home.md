@@ -58,12 +58,12 @@
 	</tr>
 	<tr>
 		<td>Nov 16</td>
-		<td>Meeting</td>
-		<td>development</td>
+		<td>No Meeting</td>
+		<td>Design Usability Tests</td>
 	</tr>
 	<tr>
 		<td>Nov 23</td>
-		<td>Meeting</td>
+		<td>Carry on the usability tests</td>
 		<td>development</td>
 	</tr>
 	<tr>
@@ -73,7 +73,7 @@
 	</tr>
 	<tr>
 		<td>Dec 7</td>
-		<td>Usability testing</td>
+		<td>Final Meeting</td>
 		<td>development</td>
 	</tr>
 	<tr>
