@@ -59,7 +59,7 @@
 	<tr>
 		<td>Nov 16</td>
 		<td>No Meeting</td>
-		<td>Design Usability Tests</td>
+                <td><a href="wiki/Task5:-Usability-Test-Design">Design Usability Tests</a></td>
 	</tr>
 	<tr>
 		<td>Nov 23</td>
