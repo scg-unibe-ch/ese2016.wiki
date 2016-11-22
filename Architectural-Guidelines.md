@@ -17,7 +17,7 @@
 
 - Controller objects should not be referenced or called directly from any part of the system. This includes also jsp files. Currently the file getsipcodes.jsp is an exception to this rule. You do not have to fix this, however, you should not access services this way.
 - Forms should only be accessed by controller and service classes.
-- Service classes accessed by controller classes.
+- Service classes should only be accessed by controller classes or other service classes.
 - DAO classes should only be accessed from service classes.
 - Model classes should only reference classes from the package  `<your_package_prefix>.model` or any of its sub-packages.
 - All dependencies to external jars or libraries should be specified through maven. The maven command ‘mvn validate’ should not fail.
@@ -26,8 +26,8 @@
 
 - Within a service class attributes that point to Dao objects (repositories) or other services must be annotated with @Autowired and not initialized explicitly.
 - Within a controller attributes that point to services should be annotated with @Autowired  and not initialized explicitly.
-- Within a controller all public methods should model service requests (be annotated with @RequestMapping).
-- DAO objects and services should only be stored in instance attributes. 
+- Within a controller all public methods should be annotated with @RequestMapping or @ModelAtrribute.
+- DAO objects and services should only be stored in instance attributes
 - All access to the database should be done through DAO objects. You should not use SQL queries to extract data from the database. Currently the service GeoDataService breaks this rules. You do not have to fix this service, however, you should not use SQL queries in any other services.
 - Form classes should only contain accessors and attributes.
 - All requests to controller objects should have logging support. A log entry should be added when a controller receives a request and when the controller completes a request. For example if a request is done to `/profile/placeAd` there should be a log entry that the controller PlaceAdController received this request and that the controller handled the request (successfully or with an error). Long entries should be placed in the file controller.log. Log entries should contain relevant information related to the request. Log entries should follow a common structure.
