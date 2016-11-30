@@ -30,7 +30,7 @@
 - DAO objects and services should only be stored in instance attributes
 - All access to the database should be done through DAO objects. You should not use SQL queries to extract data from the database. Currently the service GeoDataService breaks this rules. You do not have to fix this service, however, you should not use SQL queries in any other services.
 - Form classes should only contain accessors and attributes.
-- All requests to controller objects should have logging support. A log entry should be added when a controller receives a request and when the controller completes a request. For example if a request is done to `/profile/placeAd` there should be a log entry that the controller PlaceAdController received this request and that the controller handled the request (successfully or with an error). Long entries should be placed in the file controller.log. Log entries should contain relevant information related to the request. Log entries should follow a common structure.
+- All requests to controller objects should have logging support. A log entry should be added when a controller receives a request and when the controller completes a request. For example if a request is done to `/profile/placeAd` there should be a log entry that the controller PlaceAdController received this request and that the controller handled the request (successfully or with an error). Log entries should be placed in the file controller.log. Log entries should contain relevant information related to the request. Log entries should follow a common structure.
 
 ### 5. Testing
 
