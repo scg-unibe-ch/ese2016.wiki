@@ -83,7 +83,7 @@
 	</tr>
 	<tr>
 		<td>Dec 21</td>
-		<td>Exam preparation</td>
+		<td>Project showcase</td>
 		<td>---</td>
 	</tr>
 	<tr>
